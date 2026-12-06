@@ -1,74 +1,57 @@
-# LLM Evaluation / Preference Measurement and Alignment / Interpretabilty 
+# LLM, RAG, and Agent Evaluation / Preference Measurement
 
-## Overview
-This repository contains a collection of presentation slides that I made for evaluating Large Language Models (LLMs), together with recent papers on search and LLM application evaluation. The slides provide a framework and measurement methods for model performance, evaluation metrics, and preference measurement methods.
+Presentation materials by Minha Hwang on evaluating large language models (LLMs) and AI systems, with a Python notebook demonstrating sentence embeddings. The materials connect model-level metrics with human preference measurement, retrieval-augmented generation (RAG), and multi-step agent evaluation.
 
-## Features
-- LLM evaluation presentation (including LLM 101)
-- Sentence Embedding Applications: Semantic Reformulation and Topic Modeling (including sample Jupyter Notebook)
-- LLM model summary
-- Links to LLM evaluation framework and LLM evaluation papers 
-- Case studies and examples of model comparisons
+## Presentations and notebook
 
-## LLM Evaluation and Preference Measurement (including LLM 101)
-https://github.com/DrSquare/LLM_Evaluation/blob/main/LLM_Evaluation%20and%20Preference%20Measurement.pdf
+The 48-slide **LLM and Agent Evaluation and Preference Measurement** deck is available as a [PDF](261206.LLM_RAG_Agent_Evaluation.pdf) and an [editable PowerPoint](261206.LLM_RAG_Agent_Evaluation.pptx). It covers LLM and AI engineering fundamentals, including training stages, reasoning models, RAG, and agentic workflows. Evaluation topics include:
 
-## Sentence Embedding Applications
-https://github.com/DrSquare/LLM_Evaluation/blob/main/Sentence_Embeddings_Share_vF.ipynb
-https://github.com/DrSquare/LLM_Evaluation/blob/main/Semantic_Sentence_Embedding.pdf
+- Pre-training perplexity and post-training functional correctness, including pass@k.
+- Reference-based similarity metrics, human preference measurement, and pairwise model comparisons.
+- The RAG triad: context relevance, answer relevance, and faithfulness (groundedness).
+- Agent tasks, graders, trials, outcomes, and goal-plan-action alignment.
+- Offline evaluation, shadow deployment, and online A/B testing.
 
-## LLM model summary 
-https://github.com/DrSquare/LLM_Evaluation/blob/main/LLM_Models.pdf
+The [Sentence Embedding presentation](Semantic_Sentence_Embedding.pdf) introduces embedding models and their applications to semantic query reformulation and topic modeling. Its companion [Jupyter notebook](Sentence_Embeddings_Share_vF.ipynb) contains two demonstrations:
 
-## Case studies and examples of LLM model comparisons
-1. Chatbot Arena (LYMSYS): Comparative Eval and Leaderboard 
-https://lmarena.ai/
-https://lmarena.ai/?leaderboard
-https://arxiv.org/abs/2403.04132
-https://arxiv.org/abs/2504.20879
-2. Multi-agent evalaution: simulated environment with task completion 
-https://github.com/TheAgentCompany/TheAgentCompany
-https://the-agent-company.com/#/leaderboard
-3. Perplexity: Evaluating Online LLMs and Toloka Perplexity Case Study
-https://www.perplexity.ai/hub/blog/introducing-pplx-online-llms
-https://toloka.ai/blog/perplexity-case/
-4. LLM Online A/B Testing Framework 
-https://www.microsoft.com/en-us/research/articles/how-to-evaluate-llms-a-complete-metric-framework/
-5. RAG Evaluation
-https://www.linkedin.com/pulse/evaluating-rag-systems-comprehensive-approach-assessing-kakkar-esm9c/
-6. Evaluating Large Language Models:
-   https://www.linkedin.com/posts/minha-hwang-7440771_ai-llm-machinelearning-activity-7297997796480032769-zAva?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAAv-mQBjDr9Jz8JMW5kF3_ogzmqhJHjGXo
-7. Machine Learning Meets Cognitive Science 
-https://www.linkedin.com/posts/minha-hwang-7440771_tom-griffiths-on-using-machine-learning-and-activity-7296558609356701697-j2P9?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAAv-mQBjDr9Jz8JMW5kF3_ogzmqhJHjGXo
-8. NOLIMA: Long-Context Evaluation Beyond Literal Matching
-https://www.linkedin.com/posts/minha-hwang-7440771_nolima-long-context-evaluation-beyond-activity-7295798550905425920-4Joh?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAAv-mQBjDr9Jz8JMW5kF3_ogzmqhJHjGXo
-9. LLM Evaluation - Measurement Scale Options
-https://www.linkedin.com/posts/minha-hwang-7440771_llm-evaluation-measurement-scale-options-activity-7295417284582330368-PXS-?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAAv-mQBjDr9Jz8JMW5kF3_ogzmqhJHjGXo
-10. The Resurgence of Survey Research in the AI Era
-https://www.linkedin.com/posts/minha-hwang-7440771_ai-humandata-alignment-activity-7292901672811405312-cjZf?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAAv-mQBjDr9Jz8JMW5kF3_ogzmqhJHjGXo
-11. LLM as a judge: Search Engine Ranking Relevance
-https://www.linkedin.com/posts/minha-hwang-7440771_large-language-models-can-accurately-predict-activity-7287267842343813121-57is?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAAv-mQBjDr9Jz8JMW5kF3_ogzmqhJHjGXo
-12. Comparing Traditional and LLM-based Search for Consumer Choice
-https://www.linkedin.com/posts/minha-hwang-7440771_comparing-traditional-and-llm-based-search-activity-7287260733388529665-HmrK?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAAv-mQBjDr9Jz8JMW5kF3_ogzmqhJHjGXo
-13. Interpretable User Satisfaction Estimation for Conversational SYstem with LLM
-https://www.linkedin.com/posts/minha-hwang-7440771_240312388-activity-7281121918601121792-7rRh?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAAv-mQBjDr9Jz8JMW5kF3_ogzmqhJHjGXo  
+1. Compare cosine similarity from `all-MiniLM-L6-v2` embeddings with normalized Levenshtein edit-distance similarity. Examples include "Toyota" / "Toyota Camry" and "fast food" / "quick meal", using a reformulation threshold of `0.6`.
+2. Encode 20,000 synthetic attribute names, normalize their embeddings for KMeans clustering into eight groups, and plot a two-dimensional t-SNE projection.
 
-## Usage
-1. Download the slides or sample Jupyther from the repository.
-2. Open with Adobe PDF, PowerPoint, Google Slides, Visual Studio Code or any compatible viewer.
-3. Use the slides for presentations, research, or internal analysis.
-4. Modify or extend the slides and sample Jupyther Notebook as needed for your specific use case.
+These are teaching examples using toy queries and generated attributes, rather than benchmark results on a production dataset.
 
-## Contributing
-Contributions are welcome! To contribute:
-1. Fork the repository.
-2. Create a new branch (`feature-name` or `bugfix-name`).
-3. Add or update slide decks and Jupyther notebook.
-4. Commit your changes and push the branch.
-5. Open a Pull Request with a detailed description.
+## Run the notebook
 
-## License
-This project is licensed under the MIT License. See `LICENSE` for more details.
+Download the PDF files to read the presentations, or open the PowerPoint file in a compatible editor. To run the examples locally, use a Python 3 environment; the notebook records Python 3.10.11. Install the notebook interface and the libraries imported by its code:
 
-## Contact
-For inquiries or support, open an issue or reach out to `minha.hwang@gmail.com`.
+```powershell
+python -m pip install notebook numpy scikit-learn sentence-transformers matplotlib
+python -m notebook Sentence_Embeddings_Share_vF.ipynb
+```
+
+Select the kernel for that environment and run cells from top to bottom. The first use of `SentenceTransformer('all-MiniLM-L6-v2')` downloads model weights, so internet access is required unless the model is already cached. The clustering example processes 20,000 embeddings and runs t-SNE; it takes longer than the query-pair examples.
+
+To run a single query example, execute the import cell and the `calculate_query_similarity` definition, then run the "Toyota" / "Toyota Camry" example cell. For the edit-distance examples, also execute the cell defining `edit_distance` and `edit_distance_query_similarity`. Inspect the printed similarity scores and reformulation decisions. For a faster clustering experiment, reduce `n=20000` in the call to `generate_fake_attributes`, keeping the sample count above t-SNE's default perplexity of 30.
+
+## Evaluation references and case studies
+
+The following external resources supplement the presentations:
+
+1. Chatbot Arena: [comparative evaluation](https://lmarena.ai/) and [leaderboard](https://lmarena.ai/?leaderboard), with related papers [2403.04132](https://arxiv.org/abs/2403.04132) and [2504.20879](https://arxiv.org/abs/2504.20879).
+2. The Agent Company: [repository](https://github.com/TheAgentCompany/TheAgentCompany) and [leaderboard](https://the-agent-company.com/#/leaderboard) for agent evaluation in a simulated work environment.
+3. Perplexity: [evaluating online LLMs](https://www.perplexity.ai/hub/blog/introducing-pplx-online-llms) and the [Toloka case study](https://toloka.ai/blog/perplexity-case/).
+4. Microsoft Research: [LLM evaluation metric framework](https://www.microsoft.com/en-us/research/articles/how-to-evaluate-llms-a-complete-metric-framework/).
+5. [Evaluating RAG systems](https://www.linkedin.com/pulse/evaluating-rag-systems-comprehensive-approach-assessing-kakkar-esm9c/): retrieval and generation performance.
+6. [Evaluating large language models](https://www.linkedin.com/posts/minha-hwang-7440771_ai-llm-machinelearning-activity-7297997796480032769-zAva).
+7. [Machine learning meets cognitive science](https://www.linkedin.com/posts/minha-hwang-7440771_tom-griffiths-on-using-machine-learning-and-activity-7296558609356701697-j2P9).
+8. [NOLIMA: long-context evaluation beyond literal matching](https://www.linkedin.com/posts/minha-hwang-7440771_nolima-long-context-evaluation-beyond-activity-7295798550905425920-4Joh).
+9. [LLM evaluation measurement scale options](https://www.linkedin.com/posts/minha-hwang-7440771_llm-evaluation-measurement-scale-options-activity-7295417284582330368-PXS-).
+10. [Survey research in the AI era](https://www.linkedin.com/posts/minha-hwang-7440771_ai-humandata-alignment-activity-7292901672811405312-cjZf).
+11. [LLM as a judge for search engine ranking relevance](https://www.linkedin.com/posts/minha-hwang-7440771_large-language-models-can-accurately-predict-activity-7287267842343813121-57is).
+12. [Traditional and LLM-based search for consumer choice](https://www.linkedin.com/posts/minha-hwang-7440771_comparing-traditional-and-llm-based-search-activity-7287260733388529665-HmrK).
+13. [Interpretable user satisfaction estimation for conversational systems](https://www.linkedin.com/posts/minha-hwang-7440771_240312388-activity-7281121918601121792-7rRh).
+
+## Contributing and contact
+
+Fork the repository and open a pull request with updated presentation materials or notebook examples. When updating the evaluation presentation, include the corresponding PDF and PowerPoint versions and update the README links if filenames change. Describe the content or example changes in the pull request.
+
+For questions about the materials, open a GitHub issue or contact `minha.hwang@gmail.com`.
