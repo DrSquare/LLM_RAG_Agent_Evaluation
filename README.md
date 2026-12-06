@@ -1,10 +1,10 @@
-# LLM, RAG, and Agent Evaluation / Preference Measurement
+# Gen AI Measurement: LLM, RAG, and Agent Evaluation
 
 Presentation materials by Minha Hwang on evaluating large language models (LLMs) and AI systems, with a Python notebook demonstrating sentence embeddings. The materials connect model-level metrics with human preference measurement, retrieval-augmented generation (RAG), and multi-step agent evaluation.
 
 ## Presentations and notebook
 
-The 48-slide **LLM and Agent Evaluation and Preference Measurement** deck is available as a [PDF](261206.LLM_RAG_Agent_Evaluation.pdf) and an [editable PowerPoint](261206.LLM_RAG_Agent_Evaluation.pptx). It covers LLM and AI engineering fundamentals, including training stages, reasoning models, RAG, and agentic workflows. Evaluation topics include:
+The 48-slide **LLM and Agent Evaluation and Preference Measurement** deck is available as a [PDF](261206.LLM_RAG_Agent_Evaluation.pdf). It covers LLM and AI engineering fundamentals, including training stages, reasoning models, RAG, and agentic workflows. Evaluation topics include:
 
 - Pre-training perplexity and post-training functional correctness, including pass@k.
 - Reference-based similarity metrics, human preference measurement, and pairwise model comparisons.
@@ -21,7 +21,7 @@ These are teaching examples using toy queries and generated attributes, rather t
 
 ## Run the notebook
 
-Download the PDF files to read the presentations, or open the PowerPoint file in a compatible editor. To run the examples locally, use a Python 3 environment; the notebook records Python 3.10.11. Install the notebook interface and the libraries imported by its code:
+Download the PDF files to read the presentations. To run the examples locally, use a Python 3 environment; the notebook records Python 3.10.11. Install the notebook interface and the libraries imported by its code:
 
 ```powershell
 python -m pip install notebook numpy scikit-learn sentence-transformers matplotlib
@@ -52,6 +52,6 @@ The following external resources supplement the presentations:
 
 ## Contributing and contact
 
-Fork the repository and open a pull request with updated presentation materials or notebook examples. When updating the evaluation presentation, include the corresponding PDF and PowerPoint versions and update the README links if filenames change. Describe the content or example changes in the pull request.
+Fork the repository and open a pull request with updated presentation materials or notebook examples. When updating the evaluation presentation, include the updated PDF and update the README links if filenames change. Describe the content or example changes in the pull request.
 
 For questions about the materials, open a GitHub issue or contact `minha.hwang@gmail.com`.

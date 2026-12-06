@@ -2,7 +2,7 @@
 
 This is a teaching-materials repository, not an application or evaluation service. `README.md` is its entry point: it connects the LLM/RAG/agent evaluation presentation with the sentence-embedding presentation and its executable Python notebook. The evaluation deck explains metrics and preference measurement; the notebook implements only the embedding demonstrations, not the RAG or agent evaluation frameworks discussed in the slides.
 
-`261206.LLM_RAG_Agent_Evaluation.pptx` is the editable evaluation presentation, with a corresponding PDF for reading. `Semantic_Sentence_Embedding.pdf` supplies the conceptual context for `Sentence_Embeddings_Share_vF.ipynb`. Keep presentation descriptions grounded in the actual slides, and distinguish toy demonstrations from measured benchmark results. The README also maintains external evaluation references; retain relevant references when updating descriptions.
+`261206.LLM_RAG_Agent_Evaluation.pdf` contains the evaluation presentation. `Semantic_Sentence_Embedding.pdf` supplies the conceptual context for `Sentence_Embeddings_Share_vF.ipynb`. Keep presentation descriptions grounded in the actual slides, and distinguish toy demonstrations from measured benchmark results. The README also maintains external evaluation references; retain relevant references when updating descriptions.
 
 ## Notebook execution
 
@@ -26,5 +26,5 @@ The final code cell performs the entire clustering demonstration, including embe
 - Clustering L2-normalizes embeddings before fitting KMeans. This is Euclidean KMeans on normalized vectors, not a separate cosine-distance implementation. t-SNE receives the original embeddings for visualization.
 - KMeans and t-SNE use `random_state=42`, but synthetic attribute generation uses unseeded Python `random`. Do not describe the full clustering example as deterministic.
 - Keep explanations and runnable examples together in the `.ipynb` file. Preserve its Python kernel metadata and markdown/code cell order when editing notebook JSON; downstream cells reuse functions and variables from earlier cells.
-- When changing the evaluation presentation, update its PDF export alongside the PowerPoint. Use relative Markdown links for repository artifacts in `README.md` and update those links when dated filenames change.
+- When changing the evaluation presentation, include the updated PDF. Use relative Markdown links for repository artifacts in `README.md` and update those links when dated filenames change.
 - Contributions are presentation or notebook updates submitted through pull requests. Describe the changed material or demonstration, following the README's contribution guidance.
